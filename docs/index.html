@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de privacidad · HiSocialize</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #6C63FF;
+      --primary-deep: #4834D4;
+      --secondary: #FF6584;
+      --tertiary: #43D9AD;
+      --bg: #FAFAFA;
+      --surface: #FFFFFF;
+      --text: #1A1A1A;
+      --muted: #757575;
+      --border: #E0E0E0;
+      --radius: 20px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Poppins, system-ui, sans-serif;
+      background:
+        radial-gradient(1200px 500px at 10% -10%, rgba(108, 99, 255, 0.16), transparent 60%),
+        radial-gradient(900px 420px at 100% 0%, rgba(255, 101, 132, 0.12), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-deep));
+      box-shadow: 0 10px 24px rgba(108, 99, 255, 0.28);
+    }
+
+    .brand span {
+      font-weight: 800;
+      font-size: 22px;
+      letter-spacing: -0.5px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 5vw, 36px);
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.15;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 28px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+    }
+
+    .card > h2:first-child { margin-top: 0; }
+
+    p, li { color: #2a2a2a; font-size: 15px; }
+    ul { padding-left: 1.15rem; margin: 8px 0 0; }
+    li { margin: 6px 0; }
+
+    a { color: var(--primary); font-weight: 500; }
+    a:hover { color: var(--primary-deep); }
+
+    .pill {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(108, 99, 255, 0.08);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    footer {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"></div>
+      <span>HiSocialize</span>
+    </div>
+
+    <h1>Política de privacidad</h1>
+    <p class="meta">Última actualización: 6 de diciembre de 2026</p>
+
+    <section class="card">
+      <h2>1. Quiénes somos</h2>
+      <p>
+        HiSocialize es una aplicación móvil para descubrir, crear y organizar eventos,
+        incluyendo tareas, gastos, fotos y el equipo del evento.
+        Esta política explica qué datos tratamos cuando usás la app.
+      </p>
+
+      <h2>2. Datos que recopilamos</h2>
+      <p>Según cómo uses la app, podemos tratar:</p>
+      <ul>
+        <li><strong>Cuenta:</strong> nombre, email, teléfono, tipo de cuenta y foto de perfil.</li>
+        <li><strong>Contenido que creás:</strong> eventos, descripciones, ubicaciones, tareas, gastos, catering, fotos de galería y comentarios.</li>
+        <li><strong>Relaciones sociales:</strong> amigos, solicitudes, usuarios bloqueados e invitaciones a eventos.</li>
+        <li><strong>Identificadores técnicos:</strong> ID de usuario y tokens de notificaciones push del dispositivo.</li>
+        <li><strong>Ubicación asociada a contenido:</strong> coordenadas o dirección cuando las agregás a un evento o a una tarea.</li>
+      </ul>
+      <p>
+        El micrófono se usa solo para dictar texto de tareas. No guardamos el audio:
+        se convierte en texto y se almacena ese texto.
+      </p>
+
+      <h2>3. Para qué los usamos</h2>
+      <ul>
+        <li>Crear y mantener tu cuenta.</li>
+        <li>Mostrar y sincronizar eventos, tareas, gastos y fotos.</li>
+        <li>Permitir invitaciones, amistades y colaboración dentro de un evento.</li>
+        <li>Enviar notificaciones relacionadas con la app.</li>
+        <li>Prevenir abusos y dar soporte.</li>
+      </ul>
+      <p>No vendemos tus datos personales.</p>
+
+      <h2>4. Con quién los compartimos</h2>
+      <p>
+        Usamos proveedores para operar el servicio, en particular
+        <strong>Supabase</strong> (autenticación, base de datos y almacenamiento de archivos).
+        También pueden intervenir servicios de Apple o Google necesarios para mapas,
+        notificaciones o el funcionamiento del dispositivo.
+      </p>
+      <p>
+        El contenido de un evento puede verse por otros miembros o participantes
+        según la configuración de ese evento.
+      </p>
+
+      <h2>5. Conservación</h2>
+      <p>
+        Conservamos los datos mientras tu cuenta esté activa o mientras sean necesarios
+        para prestar el servicio. Podés pedir la eliminación de tu cuenta y de los datos
+        asociados, salvo obligaciones legales.
+      </p>
+
+      <h2>6. Seguridad</h2>
+      <p>
+        Aplicamos medidas razonables de seguridad, incluyendo transmisión cifrada (HTTPS)
+        y controles de acceso. Ningún sistema es 100% seguro.
+      </p>
+
+      <h2>7. Tus derechos</h2>
+      <p>
+        Podés acceder, corregir o pedir la eliminación de tus datos escribiendo al contacto
+        de abajo. También podés borrar o editar parte del contenido desde la propia app.
+      </p>
+
+      <h2>8. Menores</h2>
+      <p>
+        HiSocialize no está dirigida a menores de 13 años.
+        Si creés que un menor nos proporcionó datos, contactanos para eliminarlos.
+      </p>
+
+      <h2>9. Cambios</h2>
+      <p>
+        Podemos actualizar esta política. La fecha de la última actualización aparece arriba.
+        Si el cambio es relevante, lo comunicaremos en la app o por otros medios razonables.
+      </p>
+
+      <h2>10. Contacto</h2>
+      <p>
+        Responsable: Guido Falco<br />
+        Email: <a href="mailto:guidofalco15@gmail.com">guidofalco15@gmail.com</a>
+      </p>
+
+      <div class="pill">HiSocialize · eventos, en un solo lugar</div>
+    </section>
+
+    <footer>
+      Si necesitás una copia o tenés dudas sobre esta política, escribinos al email de contacto.
+    </footer>
+  </main>
+</body>
+</html>
