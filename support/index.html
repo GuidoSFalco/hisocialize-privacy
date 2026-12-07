@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Soporte · HiSocialize</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #6C63FF;
+      --primary-deep: #4834D4;
+      --bg: #FAFAFA;
+      --surface: #FFFFFF;
+      --text: #1A1A1A;
+      --muted: #757575;
+      --border: #E0E0E0;
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Poppins, system-ui, sans-serif;
+      background:
+        radial-gradient(1200px 500px at 10% -10%, rgba(108, 99, 255, 0.16), transparent 60%),
+        radial-gradient(900px 420px at 100% 0%, rgba(255, 101, 132, 0.12), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 20px; }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-deep));
+      box-shadow: 0 10px 24px rgba(108, 99, 255, 0.28);
+    }
+    .brand span { font-weight: 800; font-size: 22px; letter-spacing: -0.5px; }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 5vw, 36px);
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.15;
+    }
+    .meta { color: var(--muted); font-size: 14px; font-weight: 500; margin-bottom: 28px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    }
+    h2 { margin: 24px 0 10px; font-size: 18px; font-weight: 700; }
+    .card > h2:first-child { margin-top: 0; }
+    p, li { color: #2a2a2a; font-size: 15px; }
+    ul { padding-left: 1.15rem; margin: 8px 0 0; }
+    li { margin: 6px 0; }
+    a { color: var(--primary); font-weight: 500; }
+    a:hover { color: var(--primary-deep); }
+    .cta {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-deep));
+      color: #fff !important;
+      text-decoration: none;
+      font-weight: 700;
+      box-shadow: 0 10px 24px rgba(108, 99, 255, 0.28);
+    }
+    .links { margin-top: 18px; font-size: 14px; color: var(--muted); }
+    footer { margin-top: 24px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"></div>
+      <span>HiSocialize</span>
+    </div>
+
+    <h1>Soporte</h1>
+    <p class="meta">Ayuda para la app HiSocialize</p>
+
+    <section class="card">
+      <h2>¿Necesitás ayuda?</h2>
+      <p>
+        Si tenés un problema con la cuenta, un evento, las tareas, los gastos o cualquier
+        otra función de HiSocialize, escribinos y te respondemos lo antes posible.
+      </p>
+
+      <p style="margin-top: 18px;">
+        <a class="cta" href="mailto:guidofalco15@gmail.com?subject=Soporte%20HiSocialize">Escribir a soporte</a>
+      </p>
+
+      <h2>Datos de contacto</h2>
+      <ul>
+        <li>Email: <a href="mailto:guidofalco15@gmail.com">guidofalco15@gmail.com</a></li>
+        <li>App: HiSocialize para iOS y Android</li>
+      </ul>
+
+      <h2>Antes de escribir</h2>
+      <ul>
+        <li>Indicá el email con el que iniciás sesión.</li>
+        <li>Contanos qué estabas haciendo cuando apareció el problema.</li>
+        <li>Si podés, agregá una captura de pantalla.</li>
+      </ul>
+
+      <p class="links">
+        También podés leer la
+        <a href="https://guidosfalco.github.io/hisocialize-privacy/">política de privacidad</a>.
+      </p>
+    </section>
+
+    <footer>HiSocialize · soporte</footer>
+  </main>
+</body>
+</html>
